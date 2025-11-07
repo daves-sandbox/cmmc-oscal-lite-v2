@@ -1,26 +1,24 @@
 # System Security Plan (SSP) — Snapshot
 Generated: {{ today }}
-
-[200~% for c in controls %}
+{% for c in controls %}
 ## {{ c.control_id }} — {{ c.family }}
 Objective: {{ c.objective }}
 
-**Implementation Status**: {{ c.implementation_status|default("TBD") }}
-**Responsible Office**: {{ c.responsible_office|default("TBD") }}
+Status: {{ c.implementation_status|default("TBD") }}  
+Owner:  {{ c.responsible_office|default("TBD") }}
 
-### Policy
+Policy:
 {{ c.policy|default("[TBD]") }}
 
-### Procedure
+Procedure:
 {{ c.procedure|default("[TBD]") }}
 
-### Evidence
-{% set ev = c.evidence or [] -%}
-{% if ev|length == 0 %}- None recorded
-{% else %}
-{% for e in ev %}- {{ e.type }} — {{ e.file }} ({{ e.date|default("TBD") }})
+Evidence:
+{% for e in c.evidence or [] -%}
+- {{ e.type }} — {{ e.file }} ({{ e.date|default("TBD") }})
+{% else -%}
+- None recorded
 {% endfor %}
-{% endif %}
 
 ---
 {% endfor %}

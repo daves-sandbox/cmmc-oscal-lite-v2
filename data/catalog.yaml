@@ -1,5 +1,186 @@
 catalog:
+  # --- Level 1 (examples) ---
   - control_id: AC.L1-3.1.1
     family: Access Control
     objective: Limit information system access to authorized users, processes, or devices.
     cmmc_level: 1
+  - control_id: IA.L1-3.5.1
+    family: Identification and Authentication
+    objective: Identify information system users, processes acting on behalf of users, or devices.
+    cmmc_level: 1
+  - control_id: MP.L1-3.8.3
+    family: Media Protection
+    objective: Sanitize or destroy information system media containing Federal Contract Information before disposal or release for reuse.
+    cmmc_level: 1
+  - control_id: PE.L1-3.10.1
+    family: Physical Protection
+    objective: Limit physical access to organizational information systems, equipment, and the respective operating environments to authorized individuals.
+    cmmc_level: 1
+  - control_id: SC.L1-3.13.5
+    family: System and Communications Protection
+    objective: Implement subnetworks for publicly accessible system components that are physically or logically separated from internal networks.
+    cmmc_level: 1
+
+  # --- Level 2 (Access Control) ---
+  - control_id: AC.2.007
+    family: Access Control
+    objective: Employ the principle of least privilege, including for specific security functions and privileged accounts.
+    cmmc_level: 2
+  - control_id: AC.2.013
+    family: Access Control
+    objective: Monitor and control remote access sessions.
+    cmmc_level: 2
+  - control_id: AC.2.015
+    family: Access Control
+    objective: Route remote access via managed access control points.
+    cmmc_level: 2
+  - control_id: AC.2.016
+    family: Access Control
+    objective: Authorize remote execution of privileged commands and security-relevant information.
+    cmmc_level: 2
+
+  # --- Level 2 (Awareness & Training) ---
+  - control_id: AT.2.056
+    family: Awareness and Training
+    objective: Ensure that managers, systems administrators, and users are made aware of security risks and applicable policies.
+    cmmc_level: 2
+  - control_id: AT.2.057
+    family: Awareness and Training
+    objective: Ensure personnel are adequately trained to carry out their assigned information security-related duties and responsibilities.
+    cmmc_level: 2
+
+  # --- Level 2 (Audit & Accountability) ---
+  - control_id: AU.2.041
+    family: Audit and Accountability
+    objective: Ensure the actions of individual system users can be uniquely traced to those users.
+    cmmc_level: 2
+  - control_id: AU.2.042
+    family: Audit and Accountability
+    objective: Create and retain system audit logs and records to the extent needed to enable monitoring, analysis, investigation, and reporting.
+    cmmc_level: 2
+  - control_id: AU.2.043
+    family: Audit and Accountability
+    objective: Provide audit reduction and report generation.
+    cmmc_level: 2
+
+  # --- Level 2 (Configuration Management) ---
+  - control_id: CM.2.061
+    family: Configuration Management
+    objective: Establish and maintain baseline configurations and inventories of organizational systems.
+    cmmc_level: 2
+  - control_id: CM.2.062
+    family: Configuration Management
+    objective: Employ the principle of least functionality by configuring systems to provide only essential capabilities.
+    cmmc_level: 2
+  - control_id: CM.2.063
+    family: Configuration Management
+    objective: Control and monitor user-installed software.
+    cmmc_level: 2
+
+  # --- Level 2 (Identification & Authentication) ---
+  - control_id: IA.2.078
+    family: Identification and Authentication
+    objective: Uniquely identify and authenticate users (or processes acting on behalf of users).
+    cmmc_level: 2
+  - control_id: IA.2.080
+    family: Identification and Authentication
+    objective: Use multifactor authentication for local and network access to privileged and non-privileged accounts.
+    cmmc_level: 2
+
+  # --- Level 2 (Incident Response) ---
+  - control_id: IR.2.092
+    family: Incident Response
+    objective: Establish an operational incident-handling capability for systems that includes preparation, detection, analysis, containment, recovery, and user response activities.
+    cmmc_level: 2
+  - control_id: IR.2.093
+    family: Incident Response
+    objective: Track, document, and report incidents.
+    cmmc_level: 2
+
+  # --- Level 2 (Maintenance) ---
+  - control_id: MA.2.111
+    family: Maintenance
+    objective: Perform maintenance on organizational systems.
+    cmmc_level: 2
+  - control_id: MA.2.112
+    family: Maintenance
+    objective: Provide controls on the tools, techniques, mechanisms, and personnel used to conduct system maintenance.
+    cmmc_level: 2
+
+  # --- Level 2 (Media Protection) ---
+  - control_id: MP.2.118
+    family: Media Protection
+    objective: Protect information contained in system media prior to disposal or reuse.
+    cmmc_level: 2
+  - control_id: MP.2.120
+    family: Media Protection
+    objective: Control access to media containing CUI and maintain accountability for media during transport.
+    cmmc_level: 2
+
+  # --- Level 2 (Personnel Security) ---
+  - control_id: PS.2.127
+    family: Personnel Security
+    objective: Screen individuals prior to authorizing access to systems containing CUI.
+    cmmc_level: 2
+  - control_id: PS.2.128
+    family: Personnel Security
+    objective: Ensure that organizational systems containing CUI are protected during and after personnel actions such as terminations and transfers.
+    cmmc_level: 2
+
+  # --- Level 2 (Physical Protection) ---
+  - control_id: PE.2.131
+    family: Physical Protection
+    objective: Enforce physical access authorizations for organizational systems and facilities.
+    cmmc_level: 2
+  - control_id: PE.2.135
+    family: Physical Protection
+    objective: Monitor physical access to the facility to detect and respond to physical security incidents.
+    cmmc_level: 2
+
+  # --- Level 2 (Risk Assessment) ---
+  - control_id: RA.2.142
+    family: Risk Assessment
+    objective: Periodically assess the risk to organizational operations and assets resulting from the operation of organizational systems.
+    cmmc_level: 2
+  - control_id: RA.2.144
+    family: Risk Assessment
+    objective: Scan for vulnerabilities in organizational systems and applications periodically and when new vulnerabilities affecting those systems are identified.
+    cmmc_level: 2
+
+  # --- Level 2 (Security Assessment) ---
+  - control_id: CA.2.157
+    family: Security Assessment
+    objective: Develop, document, and periodically update system security plans that describe system boundaries, operational environment, and how security requirements are implemented.
+    cmmc_level: 2
+  - control_id: CA.2.158
+    family: Security Assessment
+    objective: Periodically assess the security controls in organizational systems to determine if the controls are effective in their application.
+    cmmc_level: 2
+
+  # --- Level 2 (System & Communications Protection) ---
+  - control_id: SC.2.178
+    family: System and Communications Protection
+    objective: Protect the confidentiality of CUI at rest and in transit; employ cryptographic mechanisms as appropriate.
+    cmmc_level: 2
+  - control_id: SC.2.179
+    family: System and Communications Protection
+    objective: Implement cryptographic protections using FIPS-validated modules where required.
+    cmmc_level: 2
+  - control_id: SC.2.184
+    family: System and Communications Protection
+    objective: Prohibit remote activation of collaborative computing devices and provide indication of devices in use.
+    cmmc_level: 2
+
+  # --- Level 2 (System & Information Integrity) ---
+  - control_id: SI.2.216
+    family: System and Information Integrity
+    objective: Monitor system security alerts and advisories and take appropriate actions in response.
+    cmmc_level: 2
+  - control_id: SI.2.217
+    family: System and Information Integrity
+    objective: Identify, report, and correct information and information system flaws in a timely manner.
+    cmmc_level: 2
+  - control_id: SI.2.218
+    family: System and Information Integrity
+    objective: Provide protection from malicious code at appropriate locations within organizational systems.
+    cmmc_level: 2
